@@ -5938,9 +5938,8 @@ body > footer:not(.site-footer) {
 
 .iit-gallery {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  align-items: start;
-  gap: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
 }
 
 .iit-gallery-item {
@@ -5949,72 +5948,12 @@ body > footer:not(.site-footer) {
 }
 
 .iit-gallery-item img {
+  display: block;
   width: 100%;
+  aspect-ratio: 4 / 3;
   border-radius: 0.75rem;
   background: var(--surface-soft);
   object-fit: cover;
-}
-
-.iit-gallery-item:hover img {
-}
-
-.iit-gallery-wide {
-  grid-column: 1 / span 7;
-  grid-row: 1;
-}
-
-.iit-gallery-wide img {
-  aspect-ratio: 1.35;
-}
-
-.iit-gallery-tall {
-  grid-column: 9 / span 4;
-  grid-row: 1;
-  margin-top: 4rem;
-}
-
-.iit-gallery-tall img {
-  aspect-ratio: 0.9;
-}
-
-.iit-gallery-small {
-  grid-column: 3 / span 5;
-  grid-row: 2;
-  margin-top: -1rem;
-}
-
-.iit-gallery-small img {
-  aspect-ratio: 1.25;
-}
-
-.iit-gallery-study {
-  grid-column: 1 / span 5;
-  grid-row: 3;
-}
-
-.iit-gallery-study img,
-.iit-gallery-community img,
-.iit-gallery-memory img {
-  aspect-ratio: 1.22;
-}
-
-.iit-gallery-project {
-  grid-column: 7 / span 6;
-  grid-row: 3;
-}
-
-.iit-gallery-project img {
-  aspect-ratio: 1.32;
-}
-
-.iit-gallery-community {
-  grid-column: 2 / span 5;
-  grid-row: 4;
-}
-
-.iit-gallery-memory {
-  grid-column: 8 / span 5;
-  grid-row: 4;
 }
 
 .iit-gallery-item figcaption {
@@ -6103,6 +6042,10 @@ body > footer:not(.site-footer) {
   .iit-hero h1 {
     font-size: clamp(3.2rem, 8vw, 5rem);
   }
+
+  .iit-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 680px) {
@@ -6180,20 +6123,10 @@ body > footer:not(.site-footer) {
     gap: 1.2rem;
   }
 
-  .iit-gallery-wide,
-  .iit-gallery-tall,
-  .iit-gallery-small,
-  .iit-gallery-study,
-  .iit-gallery-project,
-  .iit-gallery-community,
-  .iit-gallery-memory {
-    grid-column: auto;
-    grid-row: auto;
-    margin-top: 0;
-  }
-
-  .iit-gallery-wide {
+  .iit-gallery-item:last-child:nth-child(odd) {
     grid-column: 1 / -1;
+    width: calc((100% - 1.2rem) / 2);
+    justify-self: center;
   }
 
   .iit-gallery-item figcaption {
@@ -6228,14 +6161,9 @@ body > footer:not(.site-footer) {
     grid-template-columns: 1fr;
   }
 
-  .iit-gallery-wide,
-  .iit-gallery-tall,
-  .iit-gallery-small,
-  .iit-gallery-study,
-  .iit-gallery-project,
-  .iit-gallery-community,
-  .iit-gallery-memory {
-    grid-column: 1;
+  .iit-gallery-item:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: auto;
   }
 }
 
