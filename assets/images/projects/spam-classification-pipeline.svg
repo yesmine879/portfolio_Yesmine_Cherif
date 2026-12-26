@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title description">
+  <title id="title">SMS spam classification pipeline</title>
+  <desc id="description">Visualization of the spam-classification notebook workflow: split labeled messages, vectorize with CountVectorizer, fit Multinomial Naive Bayes, and evaluate predictions.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f6ff"/>
+      <stop offset="1" stop-color="#e7f2f2"/>
+    </linearGradient>
+    <linearGradient id="model" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5e42c1"/>
+      <stop offset="1" stop-color="#397a83"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#8b88a5"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="750" rx="28" fill="url(#background)"/>
+  <circle cx="1100" cy="80" r="150" fill="#b6a2ff" opacity=".18"/>
+  <text x="72" y="86" fill="#5e42c1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="750" letter-spacing="3">PYTHON · NLP</text>
+  <text x="72" y="143" fill="#252436" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="750">SMS spam classifier</text>
+  <text x="74" y="180" fill="#646477" font-family="Segoe UI, Arial, sans-serif" font-size="19">Notebook workflow · scikit-learn</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <rect x="70" y="284" width="200" height="150" rx="22" fill="#ffffff" stroke="#d7d4e5" stroke-width="2"/>
+    <text x="170" y="337" fill="#5e42c1" font-size="16" font-weight="750" letter-spacing="1">INPUT</text>
+    <text x="170" y="376" fill="#252436" font-size="21" font-weight="700">SMS dataset</text>
+    <text x="170" y="408" fill="#646477" font-size="15">ham / spam labels</text>
+
+    <path d="M282 359h45" stroke="#8b88a5" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="338" y="284" width="200" height="150" rx="22" fill="#ffffff" stroke="#d7d4e5" stroke-width="2"/>
+    <text x="438" y="337" fill="#397a83" font-size="16" font-weight="750" letter-spacing="1">PREPARE</text>
+    <text x="438" y="376" fill="#252436" font-size="21" font-weight="700">Train / test</text>
+    <text x="438" y="408" fill="#646477" font-size="15">labeled message split</text>
+
+    <path d="M550 359h45" stroke="#8b88a5" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="606" y="284" width="220" height="150" rx="22" fill="#ffffff" stroke="#d7d4e5" stroke-width="2"/>
+    <text x="716" y="337" fill="#5e42c1" font-size="16" font-weight="750" letter-spacing="1">VECTORIZATION</text>
+    <text x="716" y="376" fill="#252436" font-size="21" font-weight="700">CountVectorizer</text>
+    <text x="716" y="408" fill="#646477" font-size="15">text → word counts</text>
+
+    <path d="M838 359h45" stroke="#8b88a5" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="894" y="284" width="236" height="150" rx="22" fill="url(#model)"/>
+    <text x="1012" y="337" fill="#e2dcff" font-size="16" font-weight="750" letter-spacing="1">CLASSIFIER</text>
+    <text x="1012" y="376" fill="#ffffff" font-size="21" font-weight="700">MultinomialNB</text>
+    <text x="1012" y="408" fill="#e4e6f4" font-size="15">fit · predict</text>
+  </g>
+
+  <path d="M1012 448v58H438v-58" fill="none" stroke="#8b88a5" stroke-width="2.5" stroke-dasharray="7 8" marker-end="url(#arrow)"/>
+  <rect x="260" y="520" width="620" height="116" rx="20" fill="#ffffff" stroke="#d7d4e5" stroke-width="2"/>
+  <text x="570" y="564" fill="#5e42c1" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="750" letter-spacing="2" text-anchor="middle">EVALUATION</text>
+  <text x="570" y="601" fill="#252436" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Accuracy · classification report</text>
+  <text x="570" y="677" fill="#646477" font-family="Segoe UI, Arial, sans-serif" font-size="15" text-anchor="middle">Evaluation metrics reported on the held-out test messages</text>
+</svg>

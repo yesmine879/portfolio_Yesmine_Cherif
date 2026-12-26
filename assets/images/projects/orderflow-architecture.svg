@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title description">
+  <title id="title">OrderFlow microservices modules</title>
+  <desc id="description">Project-specific overview of the configuration, discovery, gateway, client, order, and product services in the OrderFlow repository.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151a2e"/>
+      <stop offset="1" stop-color="#252343"/>
+    </linearGradient>
+    <linearGradient id="module" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#292e49"/>
+      <stop offset="1" stop-color="#20253d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" rx="28" fill="url(#background)"/>
+  <circle cx="1070" cy="108" r="118" fill="#7456d8" opacity=".12"/>
+  <circle cx="95" cy="660" r="160" fill="#5b7df0" opacity=".08"/>
+  <text x="72" y="82" fill="#b9a7ff" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">SPRING BOOT · JAVA</text>
+  <text x="72" y="137" fill="#f7f6fb" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="750">OrderFlow</text>
+  <text x="73" y="176" fill="#b8bdd1" font-family="Segoe UI, Arial, sans-serif" font-size="20">Microservices project modules</text>
+
+  <text x="72" y="244" fill="#aeb6d1" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">PLATFORM SERVICES</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="72" y="268" width="500" height="104" rx="18" fill="url(#module)" stroke="#626c92" stroke-opacity=".7"/>
+    <circle cx="110" cy="320" r="12" fill="#9c83ff"/>
+    <text x="140" y="313" fill="#f4f3fa" font-size="22" font-weight="650">config-service</text>
+    <text x="140" y="343" fill="#aeb6d1" font-size="16">Configuration service</text>
+
+    <rect x="628" y="268" width="500" height="104" rx="18" fill="url(#module)" stroke="#626c92" stroke-opacity=".7"/>
+    <circle cx="666" cy="320" r="12" fill="#61d6c6"/>
+    <text x="696" y="313" fill="#f4f3fa" font-size="22" font-weight="650">discovery-service</text>
+    <text x="696" y="343" fill="#aeb6d1" font-size="16">Service discovery</text>
+
+    <text x="72" y="430" fill="#aeb6d1" font-size="15" font-weight="700" letter-spacing="2">API ENTRY POINT</text>
+    <rect x="72" y="454" width="1056" height="96" rx="18" fill="#322e55" stroke="#a18bff" stroke-opacity=".8"/>
+    <circle cx="112" cy="502" r="12" fill="#b89fff"/>
+    <text x="144" y="496" fill="#ffffff" font-size="24" font-weight="700">gateway-service</text>
+    <text x="144" y="526" fill="#c6c1df" font-size="16">API gateway module</text>
+
+    <text x="72" y="612" fill="#aeb6d1" font-size="15" font-weight="700" letter-spacing="2">DOMAIN MICROSERVICES</text>
+    <rect x="72" y="636" width="320" height="72" rx="16" fill="url(#module)" stroke="#626c92" stroke-opacity=".7"/>
+    <circle cx="105" cy="672" r="9" fill="#f5a85a"/>
+    <text x="128" y="680" fill="#f4f3fa" font-size="19" font-weight="650">microservice-clients</text>
+
+    <rect x="440" y="636" width="320" height="72" rx="16" fill="url(#module)" stroke="#626c92" stroke-opacity=".7"/>
+    <circle cx="473" cy="672" r="9" fill="#61d6c6"/>
+    <text x="496" y="680" fill="#f4f3fa" font-size="19" font-weight="650">microservice-commandes</text>
+
+    <rect x="808" y="636" width="320" height="72" rx="16" fill="url(#module)" stroke="#626c92" stroke-opacity=".7"/>
+    <circle cx="841" cy="672" r="9" fill="#9c83ff"/>
+    <text x="864" y="680" fill="#f4f3fa" font-size="19" font-weight="650">microservice-produits</text>
+  </g>
+</svg>

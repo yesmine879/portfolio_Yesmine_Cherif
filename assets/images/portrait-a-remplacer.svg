@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title description">
+  <title id="title">Image temporaire</title>
+  <desc id="description">Illustration abstraite à remplacer par une photo personnelle, si souhaité.</desc>
+  <rect width="320" height="240" fill="#e8eef5"/>
+  <circle cx="160" cy="82" r="42" fill="#9aabc0"/>
+  <path d="M75 220c7-55 38-82 85-82s78 27 85 82" fill="#9aabc0"/>
+  <text x="160" y="232" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#24364b">IMAGE TEMPORAIRE</text>
+</svg>
